@@ -22,13 +22,13 @@ deskrun:
 andrun:
 	dotnet run --project pallyFilePaste.Android/pallyFilePaste.Android.csproj
 
-# compile the project for linux as a framework-dependent app. 
-# meaning the app won't bundle the .NET runtime and the user has to install .NET runtime on their system
+# compile the project for linux as a self-contained app. 
+# meaning the app will bundle .NET runtime and the user can start the app without installing the .NET runtime on their system
 linpubbun:
 	dotnet publish pallyFilePaste.Desktop/pallyFilePaste.Desktop.csproj -c Release -r linux-x64 --self-contained true -p:PublishTrimmed=true
 
-# compile the project for linux as a self-contained app. 
-# meaning the app will bundle .NET runtime and the user can start the app without installing the .NET runtime on their system
+# compile the project for linux as a framework-dependent app. 
+# meaning the app won't bundle the .NET runtime and the user has to install .NET runtime on their system
 linpubunbun:
 	dotnet publish pallyFilePaste.Desktop/pallyFilePaste.Desktop.csproj -c Release -r linux-x64 --self-contained false
 
