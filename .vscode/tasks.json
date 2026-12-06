@@ -1,4 +1,3 @@
-
 {
     "version": "2.0.0",
     "tasks": [
@@ -99,6 +98,23 @@
             ],
             "group": "build",
             "problemMatcher": []
+        }, 
+        {
+    "label": "Display Current Date",
+    "type": "process",
+    "command": "date",
+    "args": [
+        "+%Y-%m-%d"
+    ],
+    "windows": {
+        "command": "powershell",
+        "args": [
+            "-NoProfile",
+            "-Command",
+            "Get-Date -Format 'yyyy-MM-dd'"
+        ]
+    },
+    "problemMatcher": []
         }
     ]
 }
