@@ -25,3 +25,5 @@ for 64-bit android: `dotnet publish pallyFilePaste.Android/pallyFilePaste.Androi
 for 32-bit android: `dotnet publish pallyFilePaste.Android/pallyFilePaste.Android.csproj -c Release -f net10.0-android -p:AndroidPackageFormat=apk -p:AndroidKeyStore=true -p:AndroidSigningKeyStore="C:\<PATH TO YOUR KEYSTORE FILE>\pallyFilePaste.keystore" -p:AndroidSigningKeyAlias=pallyFilePaste -p:AndroidSigningKeyPass=pallyFilePaste -p:AndroidSigningStorePass=pallyFilePaste -o "C:\<PATH TO YOUR OUTPUT FOLDER>" -p:RuntimeIdentifier=android-arm`
 
 note: for windows and linux, see the [Makefile](https://github.com/eightynine77/pally-file-paste/blob/main/Makefile) file. in that file, it contains commands to compile this app's source code into windows and linux app and guide on how to use them.
+
+if you want to compile this app into appimage, use [this repository](https://github.com/eightynine77/pally-appimage). see the [readme.md](https://github.com/eightynine77/pally-appimage/blob/main/README.md) in that repository 
